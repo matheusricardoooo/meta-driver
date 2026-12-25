@@ -1,0 +1,27 @@
+# Dependências
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Builds e caches
+dist/
+frontend/dist/
+.vercel/
+.vite/
+
+# Variáveis de ambiente (NUNCA versionar segredos!)
+.env
+.env.*
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Logs e SO
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
